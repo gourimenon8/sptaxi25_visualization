@@ -1,0 +1,31 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints
+.venv/
+.env
+.env.*
+*.env
+
+# Data / Models / Artifacts
+data/**
+!data/.gitkeep
+models/**
+!models/.gitkeep
+artifacts/**
+!artifacts/.gitkeep
+outputs/**
+!outputs/.gitkeep
+
+# Large/binary files (keep these out of Git history)
+*.zip
+*.pbix
+*.pkl
+*.parquet
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
